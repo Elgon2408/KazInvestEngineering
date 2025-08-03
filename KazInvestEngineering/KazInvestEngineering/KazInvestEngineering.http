@@ -1,0 +1,6 @@
+@KazInvestEngineering_HostAddress = http://localhost:5037
+
+GET {{KazInvestEngineering_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
